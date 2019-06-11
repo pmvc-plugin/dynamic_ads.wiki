@@ -7,3 +7,11 @@ https://github.com/facebook/facebook-php-ads-sdk
 
 == GTIN
 https://www.gs1tw.org/twct/web/trade.jsp?MINDEN=01
+
+== Product feed
+* Doc
+** https://developers.facebook.com/docs/marketing-api/reference/product-catalog/products/
+* SDK
+** https://github.com/facebook/facebook-php-business-sdk/blob/master/src/FacebookAds/Object/Fields/ProductItemFields.php
+** How to implement
+*** https://github.com/facebookincubator/facebook-for-woocommerce/blob/master/includes/fbproductfeed.php
