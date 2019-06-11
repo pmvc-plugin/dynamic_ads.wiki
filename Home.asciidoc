@@ -1,0 +1,9 @@
+:toc:
+:toc-placement!:
+toc::[]
+
+== Facebook sdk
+https://github.com/facebook/facebook-php-ads-sdk
+
+== GTIN
+https://www.gs1tw.org/twct/web/trade.jsp?MINDEN=01
